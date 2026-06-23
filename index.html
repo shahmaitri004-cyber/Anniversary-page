@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maitriie & Rachit - Our Anniversary</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero__content">
+            <div class="brand">LOV<span>FLIX</span></div>
+            <h1 id="movieTitle">Maitriie & Rachit</h1>
+            <div class="meta">
+                <span id="year">2026</span>
+                <span>•</span>
+                <span id="duration">Since 2024</span>
+            </div>
+            <p id="tagline">To my best friend, my partner my future husband the father of my children I love you thank you for always being there for me couldn't have been more grateful for your exsistence</p>
+            <button id="playBtn" class="play-btn">Play</button>
+        </div>
+    </header>
+
+    <!-- Opening Modal -->
+    <div id="modal" hidden class="modal">
+        <div class="modal__content">
+            <button id="closeModal" class="modal__close">✕</button>
+            <h2 id="modalTitle">Our Story Begins</h2>
+            <p id="modalText">This page is your opening scene. Replace this with your own romantic note.</p>
+        </div>
+    </div>
+
+    <!-- Story Section -->
+    <section class="story">
+        <div class="container">
+            <h2 id="storyHeading">Our Love Story</h2>
+            <p id="storyText">To my best friend, my partner my future husband the father of my children I love you thank you for always being there for me couldn't have been more grateful for your exsistence</p>
+            <div class="stats">
+                <div class="stat">
+                    <span class="stat__label">Episodes</span>
+                    <span class="stat__value" id="episodes">4</span>
+                </div>
+                <div class="stat">
+                    <span class="stat__label">Seasons</span>
+                    <span class="stat__value" id="seasons">3</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Episodes/Memories Section -->
+    <section class="memories">
+        <div class="container">
+            <h2>Our Moments</h2>
+            <div class="memory-row" id="memoryRow">
+                <!-- Memories will be rendered here -->
+            </div>
+            <button id="shuffleBtn" class="shuffle-btn">Shuffle Memories</button>
+        </div>
+    </section>
+
+    <!-- Featured Episode -->
+    <section class="featured">
+        <div class="container">
+            <div class="featured__content">
+                <h2 id="featuredTitle">The Pilot</h2>
+                <p id="featuredText">We faced challenges but chose each other. This is where our story truly began.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final Message -->
+    <section class="final">
+        <div class="container">
+            <h2 id="finalTitle">Because the best gifts aren't bought, they're made.</h2>
+            <p id="finalMessage">I made this little movie-style page just for you. Press play whenever you miss us.</p>
+        </div>
+    </section>
+
+    <!-- Credits Section -->
+    <section class="credits">
+        <div class="container">
+            <h2>Credits</h2>
+            <button id="pauseCredits" class="pause-btn">Pause</button>
+            <div class="credits__roll" id="creditsRoll">
+                <!-- Credits will be rendered here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Made with ❤️ for <a id="contactLink" href="mailto:you@example.com">you</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
